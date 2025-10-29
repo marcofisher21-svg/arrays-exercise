@@ -1,0 +1,1 @@
+This is a basic arrays exercise that shows a basic understanding of using let functions and arrays, this includes showing generating values within an array, removing them, replacing and inserting more values.
